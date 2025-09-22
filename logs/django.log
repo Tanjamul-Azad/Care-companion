@@ -1465,3 +1465,7 @@ Forbidden: /api/sensors/simulate-data/
 "GET /api/patients/patients/ HTTP/1.1" 200 1710
 Not Found: /favicon.ico
 "GET /favicon.ico HTTP/1.1" 404 3151
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
