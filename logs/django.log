@@ -1,0 +1,1467 @@
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 117
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6965
+"GET /admin HTTP/1.1" 301 0
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+"GET /static/admin/css/base.css HTTP/1.1" 200 21207
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+"GET /static/admin/css/login.css HTTP/1.1" 200 958
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+"POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+"GET /admin/ HTTP/1.1" 200 14234
+"GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+"GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+"GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+Internal Server Error: /admin/alerts/emergencyalert/
+Traceback (most recent call last):
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 179, in execute
+    res = self._query(mogrified_query)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 330, in _query
+    db.query(q)
+    ~~~~~~~~^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\connections.py", line 280, in query
+    _mysql.connection.query(self, query)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+MySQLdb.ProgrammingError: (1146, "Table 'care_companion.alerts_emergencyalert' doesn't exist")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\options.py", line 688, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\views\decorators\cache.py", line 62, in _wrapper_view_func
+    response = view_func(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\sites.py", line 242, in inner
+    return view(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\decorators.py", line 46, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\options.py", line 1926, in changelist_view
+    cl = self.get_changelist_instance(request)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\options.py", line 836, in get_changelist_instance
+    return ChangeList(
+        request,
+    ...<12 lines>...
+        self.search_help_text,
+    )
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 123, in __init__
+    self.get_results(request)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 279, in get_results
+    result_count = paginator.count
+                   ^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\paginator.py", line 93, in count
+    return c()
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\query.py", line 608, in count
+    return self.query.get_count(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\sql\query.py", line 568, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\sql\query.py", line 554, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 102, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 179, in execute
+    res = self._query(mogrified_query)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 330, in _query
+    db.query(q)
+    ~~~~~~~~^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\connections.py", line 280, in query
+    _mysql.connection.query(self, query)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: (1146, "Table 'care_companion.alerts_emergencyalert' doesn't exist")
+"GET /admin/alerts/emergencyalert/ HTTP/1.1" 500 209713
+"GET /admin/auth/group/ HTTP/1.1" 200 13703
+"GET /static/admin/css/changelists.css HTTP/1.1" 200 6566
+"GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+"GET /static/admin/js/core.js HTTP/1.1" 200 5682
+"GET /static/admin/js/actions.js HTTP/1.1" 200 7872
+"GET /admin/jsi18n/ HTTP/1.1" 200 3343
+"GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+"GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 8943
+"GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+"GET /static/admin/img/search.svg HTTP/1.1" 200 458
+"GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 232381
+"GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 292458
+"GET /static/admin/js/filters.js HTTP/1.1" 200 978
+"GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+"GET /admin/auth/group/ HTTP/1.1" 200 13703
+"GET /admin/jsi18n/ HTTP/1.1" 200 3343
+Internal Server Error: /admin/alerts/notificationsettings/
+Traceback (most recent call last):
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 179, in execute
+    res = self._query(mogrified_query)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 330, in _query
+    db.query(q)
+    ~~~~~~~~^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\connections.py", line 280, in query
+    _mysql.connection.query(self, query)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+MySQLdb.ProgrammingError: (1146, "Table 'care_companion.alerts_notificationsettings' doesn't exist")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\options.py", line 688, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\views\decorators\cache.py", line 62, in _wrapper_view_func
+    response = view_func(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\sites.py", line 242, in inner
+    return view(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\decorators.py", line 46, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\decorators.py", line 134, in _wrapper_view
+    response = view_func(request, *args, **kwargs)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\options.py", line 1926, in changelist_view
+    cl = self.get_changelist_instance(request)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\options.py", line 836, in get_changelist_instance
+    return ChangeList(
+        request,
+    ...<12 lines>...
+        self.search_help_text,
+    )
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 123, in __init__
+    self.get_results(request)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\contrib\admin\views\main.py", line 279, in get_results
+    result_count = paginator.count
+                   ^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\functional.py", line 57, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\paginator.py", line 93, in count
+    return c()
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\query.py", line 608, in count
+    return self.query.get_count(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\sql\query.py", line 568, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\sql\query.py", line 554, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 102, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 179, in execute
+    res = self._query(mogrified_query)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\cursors.py", line 330, in _query
+    db.query(q)
+    ~~~~~~~~^^^
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\MySQLdb\connections.py", line 280, in query
+    _mysql.connection.query(self, query)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: (1146, "Table 'care_companion.alerts_notificationsettings' doesn't exist")
+"GET /admin/alerts/notificationsettings/ HTTP/1.1" 500 210002
+"GET / HTTP/1.1" 200 117
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 117
+F:\Xamp\htdocs\Care companion\dashboard\urls.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 28237
+"GET /api/patients/ HTTP/1.1" 200 121
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3901
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 28237
+"GET /api/patients/ HTTP/1.1" 200 121
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 28361
+"GET /api/patients/ HTTP/1.1" 200 121
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 358
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 128
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 358
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 128
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 358
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 128
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 344
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 200 493
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\sensors\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+"GET / HTTP/1.1" 200 29096
+"GET /api/patients/ HTTP/1.1" 200 121
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3901
+"GET /api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 161
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10381
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4119
+"POST /auth/login/ HTTP/1.1" 200 10721
+"GET /auth/signup/ HTTP/1.1" 200 16222
+"GET /auth/signup/ HTTP/1.1" 200 16222
+"POST /auth/signup/ HTTP/1.1" 200 16556
+"GET /auth/login/ HTTP/1.1" 200 10381
+"POST /auth/login/ HTTP/1.1" 200 10721
+"POST /auth/login/ HTTP/1.1" 200 10721
+"POST /auth/login/ HTTP/1.1" 200 10721
+"POST /auth/login/ HTTP/1.1" 200 10712
+"POST /auth/login/ HTTP/1.1" 200 10721
+"GET /auth/signup/ HTTP/1.1" 200 16222
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\authentication\urls.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /auth/login/ HTTP/1.1" 200 10743
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4119
+"GET /auth/signup/ HTTP/1.1" 200 16245
+"POST /auth/signup/ HTTP/1.1" 200 16658
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+F:\Xamp\htdocs\Care companion\patients\models.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+F:\Xamp\htdocs\Care companion\authentication\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"POST /auth/signup/ HTTP/1.1" 200 17109
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4119
+"POST /auth/signup/ HTTP/1.1" 200 17443
+"GET /auth/login/ HTTP/1.1" 200 10562
+"POST /auth/login/ HTTP/1.1" 200 10939
+"POST /auth/login/ HTTP/1.1" 200 10939
+"POST /auth/login/ HTTP/1.1" 200 10939
+"POST /auth/login/ HTTP/1.1" 200 10939
+"POST /auth/login/ HTTP/1.1" 200 10939
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"POST /auth/signup/ HTTP/1.1" 200 16790
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4230
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"POST /auth/signup/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /api/patients/ HTTP/1.1" 200 121
+"GET /api/patients/patients/ HTTP/1.1" 200 855
+"GET /api/sensors/ HTTP/1.1" 200 229
+"GET /api/medications/ HTTP/1.1" 200 283
+Bad Request: /api/overview/
+"GET /api/overview/ HTTP/1.1" 400 41
+Not Found: /api/overview/
+"GET /api/overview/?patient_id=2 HTTP/1.1" 404 29
+"GET /api/patients/patients/ HTTP/1.1" 200 855
+Not Found: /api/overview/
+"GET /api/overview/?patient_id=1 HTTP/1.1" 404 29
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/login/ HTTP/1.1" 200 10562
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4119
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"POST /auth/signup/ HTTP/1.1" 200 16788
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"POST /auth/signup/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET /auth/signup/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+"GET / HTTP/1.1" 302 0
+F:\Xamp\htdocs\Care companion\care_companion\urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 29947
+"GET /api/patients/ HTTP/1.1" 200 121
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"GET /dashboard/ HTTP/1.1" 302 0
+Not Found: /accounts/login/
+"GET /accounts/login/?next=/dashboard/ HTTP/1.1" 404 3180
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/signup/ HTTP/1.1" 200 16404
+F:\Xamp\htdocs\Care companion\care_companion\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 344
+Not Found: /api/vitals-chart/
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 404 3198
+Not Found: /api/vitals-chart/
+"GET /api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 404 3198
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 200
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 344
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 344
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 344
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 317
+"GET /dashboard/ HTTP/1.1" 200 33873
+"GET /api/patients/ HTTP/1.1" 200 121
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 317
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 344
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 356
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 385
+"GET /dashboard/ HTTP/1.1" 200 34719
+"GET /api/patients/ HTTP/1.1" 200 121
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/?next=/dashboard/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 35531
+"GET /dashboard/ HTTP/1.1" 200 35531
+"GET /dashboard/ HTTP/1.1" 200 35712
+"GET /api/patients/ HTTP/1.1" 200 121
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /auth/profile/ HTTP/1.1" 200 10039
+"GET /dashboard/ HTTP/1.1" 200 35531
+"POST /api/sensors/simulate-data/ HTTP/1.1" 200 345
+"GET /dashboard/ HTTP/1.1" 200 35712
+"GET /api/patients/ HTTP/1.1" 200 121
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35712
+"GET /api/patients/ HTTP/1.1" 200 121
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/ HTTP/1.1" 200 36508
+"GET /api/patients/ HTTP/1.1" 200 121
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/ HTTP/1.1" 200 37300
+"GET /dashboard/ HTTP/1.1" 200 37481
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+"GET /dashboard/ HTTP/1.1" 200 38597
+"GET /dashboard/ HTTP/1.1" 200 39016
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/ HTTP/1.1" 200 39016
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/ HTTP/1.1" 200 39016
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /auth/profile/ HTTP/1.1" 200 9664
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+"GET /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/ HTTP/1.1" 200 38277
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 36565
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/ HTTP/1.1" 200 36384
+"GET /auth/logout/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 11575
+"GET /dashboard/ HTTP/1.1" 200 36384
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/ HTTP/1.1" 200 35358
+"GET /dashboard/ HTTP/1.1" 200 35358
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /auth/login/ HTTP/1.1" 200 10562
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35539
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/?next=/dashboard/ HTTP/1.1" 200 10562
+Forbidden (CSRF cookie not set.): /auth/login/
+"POST /auth/login/ HTTP/1.1" 403 2870
+"GET /auth/login/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/?next=/dashboard/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35738
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /auth/profile/ HTTP/1.1" 200 9934
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+  File "F:\Xamp\htdocs\Care companion\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Bad Request: /dashboard/
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+F:\Xamp\htdocs\Care companion\dashboard\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35739
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35739
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/ HTTP/1.1" 200 35739
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/ HTTP/1.1" 200 35744
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35744
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /auth/logout/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 12512
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35739
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 482
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 395
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 482
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 395
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /dashboard/ HTTP/1.1" 200 35675
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /auth/login/ HTTP/1.1" 302 0
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35675
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 482
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 395
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35675
+"GET /api/patients/patients/ HTTP/1.1" 200 1273
+"GET /dashboard/api/overview/?patient_id=PAT0005 HTTP/1.1" 200 363
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0005&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 482
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 317
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET /auth/signup/ HTTP/1.1" 200 16404
+"POST /auth/signup/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1676
+"GET /auth/profile/ HTTP/1.1" 200 10023
+"POST /auth/update-profile/ HTTP/1.1" 302 0
+"GET /auth/profile/ HTTP/1.1" 200 10032
+"POST /auth/update-profile/ HTTP/1.1" 302 0
+"GET /auth/profile/ HTTP/1.1" 200 10032
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0007 HTTP/1.1" 200 362
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0007&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0007 HTTP/1.1" 200 362
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0007&days=7 HTTP/1.1" 200 128
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+Forbidden: /api/alerts/trigger-panic/
+"POST /api/alerts/trigger-panic/ HTTP/1.1" 403 45
+"GET /auth/profile/ HTTP/1.1" 200 9697
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /auth/signup/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /auth/profile/ HTTP/1.1" 200 9697
+"GET /dashboard/ HTTP/1.1" 200 35770
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /dashboard/api/overview/?patient_id=PAT0007 HTTP/1.1" 200 362
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0007&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /dashboard/api/overview/?patient_id=PAT0006 HTTP/1.1" 200 367
+"GET /dashboard/api/vitals-chart/?patient_id=PAT0006&days=7 HTTP/1.1" 200 128
+"GET /auth/logout/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 11575
+"GET /dashboard/ HTTP/1.1" 302 0
+"GET /auth/login/ HTTP/1.1" 200 10562
+"GET /auth/signup/ HTTP/1.1" 200 16443
+"POST /auth/signup/ HTTP/1.1" 200 17124
+"GET /auth/signup/ HTTP/1.1" 200 16443
+"POST /auth/login/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35771
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 482
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 317
+"GET /auth/signup/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 35771
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+"GET /dashboard/api/overview/?patient_id=PAT001 HTTP/1.1" 200 482
+"GET /dashboard/api/vitals-chart/?patient_id=PAT001&days=7 HTTP/1.1" 200 317
+Forbidden: /api/sensors/simulate-data/
+"POST /api/sensors/simulate-data/ HTTP/1.1" 403 45
+"GET /dashboard/ HTTP/1.1" 200 35771
+"GET /api/patients/patients/ HTTP/1.1" 200 1710
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 3151
